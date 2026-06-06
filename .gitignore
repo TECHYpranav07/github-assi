@@ -1,0 +1,22 @@
+# User-specific configurations
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Build / IDE outputs
+.vscode/
+.idea/
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Node.js
+node_modules/
+npm-debug.log*
